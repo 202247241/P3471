@@ -49,8 +49,288 @@
     <h1>P3471 Assignment 2</h1>
   </div>
   <div class="main-content">
-    <p>Feature 1: The Price is Right? Not Exactly: Rising Food Costs in the UK</p>
-   <p>Inflation rates are declining, so why is it still so hard to make our budget stretch to our food shop? The cumulative rise in food prices continues to place pressure on household budgets. Figures released by <a href=“https://foodfoundation.org.uk/news/food-prices-tracker-november-2026”> The Food Foundation</a> reveal that in April 2022, the average weekly shop for a single adult woman cost £40.22, now coming in at £53.61 in November 2026. The price of the average single male’s weekly shop has also taken a steep increase, costing £43.36 in April 2022, whereas now costing a whopping £60.17. </p>
+  
+<!-- FEATURE ARTICLE: THE PRICE IS RIGHT? -->
+
+<article class="feature-article">
+
+  <style>
+    .feature-article {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 20px 24px 60px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #292929;
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    .feature-article p {
+      margin-bottom: 24px;
+    }
+
+    .feature-article a {
+      color: #a33d35;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .feature-article a:hover {
+      color: #69231f;
+    }
+
+    .feature-article h2 {
+      font-size: 25px;
+      line-height: 1.3;
+      margin: 48px 0 20px;
+      color: #292929;
+    }
+
+    .feature-article .standfirst {
+      font-size: 21px;
+      line-height: 1.6;
+      font-weight: 500;
+      margin-bottom: 32px;
+    }
+
+    .feature-article .drop-cap::first-letter {
+      float: left;
+      font-size: 65px;
+      line-height: 0.85;
+      padding: 7px 9px 0 0;
+      font-weight: bold;
+      color: #a33d35;
+    }
+
+    .feature-article .stat-highlight {
+      margin: 38px 0;
+      padding: 28px 20px;
+      text-align: center;
+      border-top: 2px solid #a33d35;
+      border-bottom: 2px solid #a33d35;
+    }
+
+    .feature-article .stat-highlight strong {
+      display: block;
+      font-size: 43px;
+      line-height: 1.2;
+      color: #a33d35;
+      margin-bottom: 8px;
+    }
+
+    .feature-article .stat-highlight span {
+      display: block;
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .feature-article blockquote {
+      margin: 40px 0;
+      padding: 12px 25px;
+      border-left: 4px solid #a33d35;
+      font-size: 23px;
+      line-height: 1.5;
+      font-weight: bold;
+      color: #444;
+    }
+
+    .feature-article .flourish-placeholder {
+      margin: 35px 0;
+      min-height: 220px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #f5f1ed;
+      border: 1px dashed #aaa;
+      color: #777;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    .feature-article .article-note {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #666;
+      margin-top: -15px;
+      margin-bottom: 35px;
+    }
+
+    .feature-article .article-ending {
+      font-size: 19px;
+      font-weight: 500;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 600px) {
+      .feature-article {
+        padding: 15px 18px 40px;
+        font-size: 16px;
+      }
+
+      .feature-article .standfirst {
+        font-size: 19px;
+      }
+
+      .feature-article h2 {
+        font-size: 22px;
+      }
+
+      .feature-article .stat-highlight strong {
+        font-size: 36px;
+      }
+
+      .feature-article blockquote {
+        font-size: 20px;
+        padding-left: 18px;
+      }
+    }
+  </style>
+
+  <!-- INTRODUCTION -->
+
+  <p class="standfirst">
+    Inflation rates are declining, so why is it still so hard to make our budget stretch to our food shop?
+  </p>
+
+  <p class="drop-cap">
+    The cumulative rise in food prices continues to place pressure on household budgets. Figures released by
+    <a href="https://foodfoundation.org.uk/news/food-prices-tracker-november-2026" target="_blank">The Food Foundation</a>
+    reveal that in April 2022, the average weekly shop for a single adult woman cost £40.22, now coming in at £53.61 in November 2026. The price of the average single male’s weekly shop has also taken a steep increase, costing £43.36 in April 2022, whereas now costing a whopping £60.17.
+  </p>
+
+  <div class="stat-highlight">
+    <strong>£53.61</strong>
+    <span>The average weekly food shop for a single adult woman in November 2026, compared with £40.22 in April 2022. (The Food Foundation)</span>
+  </div>
+
+  <p>
+    In 2023, food price inflation hit 19.1%, <a href="https://commonslibrary.parliament.uk/research-briefings/cdp-2026-0004/" target="_blank">according to a report by the House of Commons</a>, which was the highest rate of increase since 1977. The rate of food price inflation currently sits at 1.9%, according to figures published recently by the Office for National Statistics (ONS). However, The Food Foundation anticipate that inflation will rise to approximately 6-9% by the end of the year. Is the weekly food shop becoming more of a privilege rather than a necessity?
+  </p>
+
+  <p>
+    On average in the UK, 11% of total household spending goes towards the food shop per month (<a href="https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/april2024tomarch2025" target="_blank">ONS</a>). Against a typical net monthly income of around £2,323 (based on a £37,500 salary after standard deductions), groceries alone equal roughly 14% of take-home pay. For many households across the UK, this is a worrying situation.
+  </p>
+
+  <p>
+    In a <a href="https://www.gov.uk/government/news/concerns-about-food-prices-remain-high-in-latest-annual-consumer-tracking-data" target="_blank">report</a> published by The Food Standards Agency, findings reveal that food insecurity has resulted in 52% of people cutting down on their food budget, and 62% of people eating food past its use by date.
+  </p>
+
+  <!-- FLOURISH VISUALISATION 1: INSERT HERE -->
+
+  <div class="flourish-placeholder">
+    FLOURISH VISUALISATION 1
+    <br>
+    Insert your first Flourish embed here.
+  </div>
+
+  <!-- FOOD INSECURITY -->
+
+  <h2>The growing divide in food affordability</h2>
+
+  <p>
+    Low-income households are disproportionately affected because food accounts for a greater proportion of their disposable income. Lower-income households spend a higher proportion of their income on groceries and face steeper trade-offs between food, energy, and other bills when prices rise. Some families are going to foodbanks for support, with foodbank usage up by 45% compared to that of 2019. Trussell, formerly <a href="https://www.trussell.org.uk/news-and-research/latest-stats/end-of-year-stats" target="_blank">The Trussell Trust, distributed 2.6 million emergency food parcels</a> across the UK last year. This may suggest potential disparities in the provision of food support to those at greatest need.
+  </p>
+
+  <div class="stat-highlight">
+    <strong>2.6 million</strong>
+    <span>Emergency food parcels distributed across the UK by Trussell last year.</span>
+  </div>
+
+  <!-- SUPERMARKET COSTS -->
+
+  <h2>Are supermarkets part of the problem?</h2>
+
+  <p>
+    Supermarkets are also feeling the pinch due to higher running costs in terms of energy, taxes, and supply expenses. To combat this, the UK government is negotiating with the European Union to enable supermarkets to save up to £200 per shipment of fresh food in aid of limiting hefty costs across supply chains (<a href="https://commonslibrary.parliament.uk/research-briefings/cdp-2026-0004/" target="_blank">Parliamentary Questions on behalf of HM Treasury</a>). However, the Office for Budget Responsibility does not expect this to change food inflation rates. Are supermarkets responding to increased business rates or do their pricing practices reflect a bigger issue?
+  </p>
+
+  <!-- WE'RE NOT BUYING IT -->
+
+  <h2>We're Not Buying It: consumers fight back</h2>
+
+  <p>
+    We’re Not Buying It is hitting back at UK food retailers directly. In October 2026, on Budget Day, they conducted a nationwide 24-hour boycott aimed towards major supermarkets. The boycott included both in-store and online shopping.
+  </p>
+
+  <p>
+    We’re Not Buying It gained <a href="https://www.instagram.com/p/DfIKU6ECBfK/?utm_source=ig_web_copy_link&amp;evlk=NTc4MTIwNjQ2YQ==" target="_blank">35 thousand pledge signatures</a> in support of their campaign demanding price caps on essential foods. Their tagline is clear:
+  </p>
+
+  <blockquote>
+    “For one day, don't buy anything from a supermarket. Food prices have to come down, and this is how we say so.”
+  </blockquote>
+
+  <p>
+    Instead of buying from major retailers, We’re Not Buying It urged the public to shop at locally owned, independent businesses. Their proposal resonated with the public online. We’re Not Buying It amassed over 100k followers across TikTok and Instagram.
+  </p>
+
+  <p>
+    Despite gaining attention on social media, the October boycott did not translate into immediate political discussion from the government, so the campaign carries on. The next boycott specifically targets Tesco, encouraging shoppers not to buy at the supermarket giant for the month of December. As of December 1st, their petition has 40k signatures. The campaign has certainly driven awareness and mobilised consumer dissatisfaction, but if the government refuse to cap food prices, the campaign’s impact may remain symbolic.
+  </p>
+
+  <!-- PRICE CAP PROPOSALS -->
+
+  <h2>Could price caps be the answer?</h2>
+
+  <p>
+    The Scottish National Party (SNP) have <a href="https://www.gov.scot/binaries/content/documents/govscot/publications/consultation-paper/2026/09/price-controls-essential-food-items-consultation-paper/documents/price-controls-essential-food-items-consultation-paper/price-controls-essential-food-items-consultation-paper/govscot%3Adocument/price-controls-essential-food-items-consultation-paper.pdf" target="_blank">proposed a price cap</a> on up to 50 food items that are deemed essential. The price caps would apply in-store and online to large retailers with an annual turnover of £250 million, with 50% of that total turnover representing groceries. <a href="https://www.lawscot.org.uk/news-and-events/law-society-news/food-price-cap-proposal-prompts-questions-on-devolution-and-risks/" target="_blank">The Law Society of Scotland argued</a> that the price cap proposal may “go beyond the Scottish Parliament’s devolved powers while causing unintended harm to consumers and suppliers” and warned that price caps on specific items may increase the price of other non-essentials.
+  </p>
+
+  <p>
+    Justin King, the former CEO of Sainsbury’s <a href="https://www.bbc.co.uk/news/articles/c5y7qz806q3o" target="_blank">said of the proposals to the BBC</a>, they would cause “all sorts of competition laws” and that they were “pretty silly”. Westminster has not introduced compulsory price caps for supermarkets.
+  </p>
+
+  <!-- FOOD FOUNDATION METHODOLOGY -->
+
+  <h2>What's in the weekly food basket?</h2>
+
+  <p>
+    The Food Foundation’s food prices tracker monitors the price rate of supermarket products as part of a ‘weekly basket shop’ for a single man and a single woman. The products included in tracking are based on the <a href="https://www.jrf.org.uk/income-savings-and-debt/a-minimum-income-standard-for-the-united-kingdom-in-2026" target="_blank">Minimum Income Standard Basket</a>, which originated at Loughborough University’s Centre for Research in Social Policy (CRSP). The baskets include essential products such as milk, eggs, bread, butter, meat, and vegetables.
+  </p>
+
+  <!-- FLOURISH VISUALISATION 2: INSERT HERE -->
+
+  <div class="flourish-placeholder">
+    FLOURISH VISUALISATION 2
+    <br>
+    Insert your second Flourish embed here.
+  </div>
+
+  <p class="article-note">
+    <strong>Note:</strong> “The male basket has slightly more items and men have higher calorie requirements and so this basket costs slightly more than the female basket. The price is calculated by taking the cost of each item in the basket from the Tesco online website, and then calculating the cost of the proportion of the product that would be consumed that week.” (Food Foundation, 2026).
+  </p>
+
+  <!-- CONSUMER PERCEPTIONS -->
+
+  <h2>Do consumers trust supermarket pricing?</h2>
+
+  <p>
+    YouGov conducted a <a href="https://yougov.com/en-gb/daily-results/20260520-afeca-3" target="_blank">survey</a> on over 6000 adults in the UK on how they feel about the price of essential food products.
+  </p>
+
+  <!-- FLOURISH VISUALISATION 3: INSERT HERE -->
+
+  <div class="flourish-placeholder">
+    FLOURISH VISUALISATION 3
+    <br>
+    Insert your third Flourish embed here.
+  </div>
+
+  <p>
+    36% of the surveyed adults believe that supermarkets are taking their profits into consideration while pricing in a moderate amount, whereas 35% believe they are including a lot of room for profits in the pricing of basic foods. With 71% of respondents combined, it’s clear consumers feel suspicion towards the pricing practices of supermarkets, they may perceive that supermarkets prioritise profit over affordability.
+  </p>
+
+  <!-- CONCLUSION -->
+
+  <p class="article-ending">
+    The landscape of food pricing inflation rates is unclear, with inflation due to rise towards the end of this year. We’re Not Buying It continue to apply pressure on the UK government demanding change, whilst the SNP are gaining evidence from the public on potential price caps, and the supermarkets continue to draw in huge profits. It seems tensions will continue to rise, but will our prices ever stop?
+  </p>
+
+</article>
+
   </div>
 
 <button type="button" onclick="alert('Peek-a-boo!')">Click Me!</button>
